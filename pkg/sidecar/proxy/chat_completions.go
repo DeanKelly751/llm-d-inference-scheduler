@@ -28,6 +28,9 @@ var (
 
 	// CompletionsPath is the legacy completions path
 	CompletionsPath = "/v1/completions"
+
+	// ImagesGenerationsPath is the OpenAI-compatible image generation path
+	ImagesGenerationsPath = "/v1/images/generations"
 )
 
 func (s *Server) chatCompletionsHandler(w http.ResponseWriter, r *http.Request) {
