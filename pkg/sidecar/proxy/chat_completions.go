@@ -28,6 +28,9 @@ var (
 
 	// CompletionsPath is the legacy completions path
 	CompletionsPath = "/v1/completions"
+
+	// AudioTranscriptionsPath is the OpenAI-compatible speech-to-text path
+	AudioTranscriptionsPath = "/v1/audio/transcriptions"
 )
 
 func (s *Server) chatCompletionsHandler(w http.ResponseWriter, r *http.Request) {
