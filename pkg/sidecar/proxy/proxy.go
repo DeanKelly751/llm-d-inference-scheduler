@@ -168,7 +168,10 @@ func (s *Server) createRoutes() *http.ServeMux {
 	})
 	mux.HandleFunc("POST "+ChatCompletionsPath, s.chatCompletionsHandler) // /v1/chat/completions (openai)
 	mux.HandleFunc("POST "+CompletionsPath, s.chatCompletionsHandler)     // /v1/completions (legacy)
-	mux.HandleFunc("POST "+AudioSpeechPath, s.audioSpeechHandler)         // /v1/audio/speech (TTS)
+	mux.HandleFunc("POST "+AudioSpeechPath, s.audioSpeechHandler)                     // /v1/audio/speech (TTS)
+	mux.HandleFunc("POST "+AudioTranscriptionsPath, s.audioTranscriptionsHandler)      // /v1/audio/transcriptions (STT)
+	mux.HandleFunc("POST "+ImagesGenerationsPath, s.imagesGenerationsHandler)          // /v1/images/generations
+	mux.HandleFunc("POST "+InferencePath, s.inferenceHandler)                          // /v1/inference (routing hints)
 
 	s.decoderProxy = s.createDecoderProxyHandler(s.decoderURL, s.config.DecoderInsecureSkipVerify)
 

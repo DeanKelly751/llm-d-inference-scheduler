@@ -24,4 +24,6 @@ func RegisterAllPlugins() {
 	plugins.Register(scorer.ActiveRequestType, scorer.ActiveRequestFactory)
 	plugins.Register(scorer.NoHitLRUType, scorer.NoHitLRUFactory)
 	plugins.Register(scorer.TTSScorerType, scorer.TTSScorerFactory)
+	plugins.Register(scorer.STTScorerType, scorer.STTScorerFactory)
+	plugins.Register(scorer.DiffusionScorerType, scorer.DiffusionScorerFactory)
 }
