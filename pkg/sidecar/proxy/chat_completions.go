@@ -28,6 +28,9 @@ var (
 
 	// CompletionsPath is the legacy completions path
 	CompletionsPath = "/v1/completions"
+
+	// InferencePath is the custom inference endpoint with routing hints
+	InferencePath = "/v1/inference"
 )
 
 func (s *Server) chatCompletionsHandler(w http.ResponseWriter, r *http.Request) {
